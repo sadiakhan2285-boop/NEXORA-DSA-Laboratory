@@ -1,0 +1,7 @@
+customtkinter
+matplotlib
+numpy
+Pillow
+networkx
+pygame
+pyttsx3
